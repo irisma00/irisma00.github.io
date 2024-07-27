@@ -14,7 +14,7 @@ authors:
 #   - 'Equal contribution'
 
 date: '2023-05-16T00:00:00Z'
-doi: 'https://doi.org/10.1109/SEENG59157.2023.00005'
+doi: ''
 
 # Schedule page publish date (NOT publication's date).
 publishDate: '2023-05-16T00:00:00Z'
@@ -22,7 +22,7 @@ publishDate: '2023-05-16T00:00:00Z'
 # Publication type.
 # Accepts a single type but formatted as a YAML list (for Hugo requirements).
 # Enter a publication type from the CSL standard.
-publication_types: ['paper-workshop']
+publication_types: ['workshop']
 
 # Publication name and optional abbreviated publication name.
 publication: In *2023 IEEE/ACM 5th International Workshop on Software Engineering Education for the Next Generation*
