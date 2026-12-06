@@ -191,6 +191,7 @@ h1, h2, h3 { font-weight: 700; line-height: 1.25; margin: 0; }
   margin-bottom: 3px;
 }
 .pub-meta .venue { color: var(--muted); font-weight: 600; }
+.pub-meta strong { color: var(--text); font-weight: 700; }
 
 .pub-title {
   font-weight: 700;
