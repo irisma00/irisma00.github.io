@@ -40,10 +40,12 @@
             <span class="entry-meta">
               {{ (time.AsTime (printf "%s-01" $exp.date_start)).Format "Jan 2006" }} –
               {{ if $exp.date_end }}{{ (time.AsTime (printf "%s-01" $exp.date_end)).Format "Jan 2006" }}{{ else }}Present{{ end }}
-              {{ with $exp.location }} · {{ . }}{{ end }}
             </span>
           </div>
-          <div class="entry-org">{{ with $exp.org_url }}<a href="{{ . }}" target="_blank" rel="noopener">{{ $exp.org }}</a>{{ else }}{{ $exp.org }}{{ end }}</div>
+          <div class="entry-row">
+            <span class="entry-org">{{ with $exp.org_url }}<a href="{{ . }}" target="_blank" rel="noopener">{{ $exp.org }}</a>{{ else }}{{ $exp.org }}{{ end }}</span>
+            {{ with $exp.location }}<span class="entry-meta">{{ . }}</span>{{ end }}
+          </div>
         </div>
       {{ end }}
     </section>
