@@ -16,7 +16,7 @@
   --page-pad-top: 32px;
   --page-pad-x: 24px;
   --page-max: calc(var(--max-width) + var(--sidebar-width) + var(--gap));
-  --sidebar-top: 88px;
+  --sidebar-top: 84px;
   font-size: 93.75%; /* 15px at the default browser text size */
 }
 
@@ -45,9 +45,9 @@ html, body {
 
 body {
   font-family: "Crimson Pro", serif;
-  font-size: 1.3rem;
+  font-size: 1.13rem;
   font-weight: 400;
-  line-height: 1.35;
+  line-height: 1.4;
 }
 
 code, pre, kbd {
@@ -93,7 +93,7 @@ h1, h2, h3 { font-weight: 700; line-height: 1.25; margin: 0; }
 }
 
 .sidebar h1 {
-  font-size: calc(1.9rem * var(--sidebar-scale));
+  font-size: calc(1.65rem * var(--sidebar-scale));
   color: var(--accent);
   margin-bottom: 2px;
 }
@@ -142,7 +142,7 @@ h1, h2, h3 { font-weight: 700; line-height: 1.25; margin: 0; }
 .section:last-child { margin-bottom: 0; }
 
 .section h2 {
-  font-size: 1.6rem;
+  font-size: 1.4rem;
   color: var(--accent);
   letter-spacing: 0.04em;
   border-bottom: 1px solid var(--border);
@@ -151,7 +151,7 @@ h1, h2, h3 { font-weight: 700; line-height: 1.25; margin: 0; }
 }
 
 /* running text: about 72 characters a line */
-#about p { max-width: 39rem; }
+#about p { max-width: 34rem; }
 
 .honors { display: grid; gap: 24px; }
 .honor-org { margin-bottom: 8px; }
@@ -160,10 +160,10 @@ h1, h2, h3 { font-weight: 700; line-height: 1.25; margin: 0; }
 .honors li:last-child { margin-bottom: 0; }
 /* line icons, drawn in the text color */
 .honor-icon { flex: none; color: var(--text); }
-.honor-icon svg { display: block; width: 22px; height: 22px; stroke-width: 1.75; }
+.honor-icon svg { display: block; width: 20px; height: 20px; stroke-width: 1.75; }
 .honor-year, .honor-amount {
   color: var(--muted);
-  font-size: 1.2rem;
+  font-size: 1.05rem;
 }
 
 /* ---- names and small lines (honors, mentoring) ---- */
@@ -260,7 +260,7 @@ h1, h2, h3 { font-weight: 700; line-height: 1.25; margin: 0; }
 
 .pub-title {
   font-weight: 700;
-  font-size: 1.2rem;
+  font-size: 1.1rem;
   margin-bottom: 4px;
 }
 .pub-title a { color: var(--text); }
@@ -319,7 +319,7 @@ h1, h2, h3 { font-weight: 700; line-height: 1.25; margin: 0; }
   .mentees { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .pub { align-items: flex-start; gap: 12px; }
   .pub-figure { width: 104px; height: 72px; padding: 4px; margin-top: 4px; }
-  .pub-title { font-size: 1.08rem; line-height: 1.25; }
+  .pub-title { font-size: 1.05rem; line-height: 1.25; }
 }
 
 /* touch screens: tap areas of at least 44 x 44 px */
