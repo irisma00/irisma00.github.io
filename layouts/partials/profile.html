@@ -1,24 +1,33 @@
+{{/* Photo, name and links at the top of every page. The homepage also shows the bio here. */}}
 {{ $admin := site.GetPage "/authors/admin" }}
 {{ $avatar := ($admin.Resources.GetMatch "avatar*") }}
 {{ $email := "" }}
 {{ range $admin.Params.social }}
   {{ if eq .icon "envelope" }}{{ $email = strings.TrimPrefix "mailto:" .link }}{{ end }}
 {{ end }}
-<aside class="sidebar">
-  {{ with $avatar }}
-    {{ $img := .Fill "240x240 Center" }}
-    <img class="avatar" src="{{ $img.RelPermalink }}" alt="{{ $admin.Title }}">
-  {{ end }}
-  <h1><a href="/" style="color:inherit;">{{ $admin.Title }}</a></h1>
-  <div class="role">{{ $admin.Params.role }}</div>
-  {{ range $admin.Params.organizations }}
-    <div class="org"><a href="{{ .url }}">{{ .name }}</a></div>
-  {{ end }}
-  {{ with $email }}
-    <div class="email"><a href="mailto:{{ . }}">{{ . }}</a></div>
-  {{ end }}
+<header class="profile{{ if not .IsHome }} compact{{ end }}">
+  <div class="profile-id">
+    {{ with $avatar }}
+      {{ $img := .Fill "360x360 Center" }}
+      <img class="avatar" src="{{ $img.RelPermalink }}" width="168" height="168" alt="{{ $admin.Title }}">
+    {{ end }}
+    {{ if .IsHome }}{{ template "contact" (dict "admin" $admin "email" $email) }}{{ end }}
+  </div>
+  <div class="profile-main">
+    <h1><a href="/">{{ $admin.Title }}</a></h1>
+    <div class="role">{{ $admin.Params.role }}{{ range $admin.Params.organizations }}, <a href="{{ .url }}">{{ .name }}</a>{{ end }}</div>
+    {{ if .IsHome }}
+      <section id="about">{{ $admin.Content }}</section>
+    {{ else }}
+      {{ template "contact" (dict "admin" $admin "email" $email) }}
+    {{ end }}
+  </div>
+</header>
+
+{{ define "contact" }}
+  {{ with .email }}<div class="email"><a href="mailto:{{ . }}">{{ . }}</a></div>{{ end }}
   <div class="social">
-    {{ range $admin.Params.social }}
+    {{ range .admin.Params.social }}
       {{ if eq .icon "twitter" }}
         <a href="{{ .link }}" title="Twitter / X" target="_blank" rel="noopener"><i class="fab fa-twitter"></i></a>
       {{ else if eq .icon "graduation-cap" }}
@@ -34,4 +43,4 @@
       {{ end }}
     {{ end }}
   </div>
-</aside>
+{{ end }}

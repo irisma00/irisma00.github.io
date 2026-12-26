@@ -3,22 +3,16 @@
 
 <div class="page">
 
-  {{ partial "sidebar.html" . }}
+  {{ partial "profile.html" . }}
 
   <div class="content">
 
-    <div class="section intro">
-      <section id="about">
-        <h2>About Me</h2>
-        {{ $admin.Content }}
-      </section>
-      <section id="interests">
-        <h2>Research Interests</h2>
-        <ul>
-          {{ range $admin.Params.interests }}<li>{{ . }}</li>{{ end }}
-        </ul>
-      </section>
-    </div>
+    <section class="section" id="interests">
+      <h2>Research Interests</h2>
+      <ul class="interests">
+        {{ range $admin.Params.interests }}<li>{{ . }}</li>{{ end }}
+      </ul>
+    </section>
 
     <section class="section" id="projects">
       <h2>Projects</h2>
