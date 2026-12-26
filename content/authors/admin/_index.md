@@ -22,14 +22,13 @@ organizations:
     url: https://uci.edu/
 
 # Short bio (displayed in user profile at end of posts)
-bio: My research focuses on agentic engineering architecture, agentic search, verified coding agents, and LLM memorization.
+bio: My research focuses on agent search, engineering, architecture and evaluation, agent and LLM memorization, and LLM assisted formal verification.
 
 # Interests to show in About widget
 interests:
-  - Agentic Engineering Architecture
-  - Agentic Search
-  - Verified Coding Agents
-  - LLM Memorization
+  - Agent Search, Engineering, Architecture & Evaluation
+  - Agent & LLM Memorization
+  - LLM Assisted Formal Verification
 
 # Social/Academic Networking
 # For available icons, see: https://wowchemy.com/docs/getting-started/page-builder/#icons
@@ -73,6 +72,6 @@ highlight_name: true
 ---
 
 
-I am a PhD candidate at [UC Irvine](https://uci.edu/), working with [Cristina Videira Lopes](https://mondego.ics.uci.edu/members/) at the [Mondego Research Group](https://mondego.ics.uci.edu/publications/). I am also fortunate to be mentored by and to collaborate with [Alberto Krone-Martins](https://scholar.google.com/citations?user=PbdCJBAAAAAJ&hl=en). My work spans agentic engineering architecture, agentic search, coding agents that write verified code, and memorization in LLMs.
+I am a PhD candidate at [UC Irvine](https://uci.edu/), working with [Cristina Videira Lopes](https://mondego.ics.uci.edu/members/) at the [Mondego Research Group](https://mondego.ics.uci.edu/publications/). I am also fortunate to be mentored by and to collaborate with [Alberto Krone-Martins](https://scholar.google.com/citations?user=PbdCJBAAAAAJ&hl=en). My work spans agent search, engineering, architecture and evaluation, memorization in agents and LLMs, and LLM assisted formal verification.
 
 I received a B.S. in Agronomy and Computer Science at [Iowa State University](https://www.iastate.edu/). I worked as an undergraduate research assistant at [Laboratory for Software Design](https://lab-design.github.io/) with [Hridesh Rajan](https://hridesh.github.io/) and [Robert Dyer](https://cse.unl.edu/~rdyer/) on an ultra-large data mining project.
