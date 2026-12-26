@@ -85,7 +85,6 @@ h1, h2, h3 { font-weight: 700; line-height: 1.25; margin: 0; }
 .profile.compact .role { margin: 2px 0 4px; }
 .profile.compact .social { justify-content: flex-start; gap: 16px; }
 
-#about p { max-width: 28.5em; } /* about 72 characters a line */
 #about p a { color: var(--bio-link); }
 
 /* ---- sections ---- */
