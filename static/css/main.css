@@ -6,6 +6,7 @@
   --bg: #ffffff;
   --accent: #4338ca;
   --link: #2563eb;
+  --bio-link: #1e40af;
   --border: #e4e2dc;
   --border-soft: #edece7;
   --tag-bg: #f2f1ec;
@@ -21,6 +22,7 @@
     --bg: #16151a;
     --accent: #a5b4fc;
     --link: #7aa2f7;
+    --bio-link: #93b4fb;
     --border: #302e35;
     --border-soft: #29272d;
     --tag-bg: #211f25;
@@ -83,8 +85,7 @@ h1, h2, h3 { font-weight: 700; line-height: 1.25; margin: 0; }
 .profile.compact .role { margin: 2px 0 4px; }
 .profile.compact .social { justify-content: flex-start; gap: 16px; }
 
-#about p a { color: inherit; text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--accent) 45%, transparent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
-#about p a:hover { color: var(--link); }
+#about p a { color: var(--bio-link); }
 
 /* ---- sections ---- */
 .section { margin-bottom: 32px; }
