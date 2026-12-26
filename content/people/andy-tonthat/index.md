@@ -1,6 +1,6 @@
 ---
 title: Andy Anh-Huy Tonthat
-summary: Undergraduate Student, UCI (Summer 2024)
+summary: Undergrad, UCI (Summer 2024)
 avatar: panda
 tags:
   - Mentoring

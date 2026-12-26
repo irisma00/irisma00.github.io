@@ -6,7 +6,7 @@
     {{ $parts := split (strings.TrimSuffix ")" $p.Params.summary) " (" }}
     <div class="mentee">
       {{ with $p.Params.avatar }}{{ with resources.Get (printf "media/people/%s.svg" .) }}
-        <span class="mentee-avatar"><img src="{{ .RelPermalink }}" width="56" height="56" alt=""></span>
+        <span class="mentee-avatar"><img src="{{ .RelPermalink }}" width="38" height="38" alt=""></span>
       {{ end }}{{ end }}
       <div class="mentee-text">
         <div class="entry-title">{{ if $link }}<a href="{{ $link }}" target="_blank" rel="noopener">{{ $p.Title }}</a>{{ else }}{{ $p.Title }}{{ end }}</div>
