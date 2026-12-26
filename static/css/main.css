@@ -67,18 +67,20 @@ h1, h2, h3 { font-weight: 700; line-height: 1.25; margin: 0; }
 .profile .avatar { display: block; width: 168px; height: 168px; border-radius: 50%; object-fit: cover; }
 .profile-id { text-align: center; }
 .profile-id .avatar { margin-bottom: 16px; }
-.profile h1 { font-size: 2.4rem; line-height: 1.15; margin-bottom: 12px; }
+.profile h1 { font-size: 2.4rem; line-height: 1.15; }
 .profile h1 a { color: var(--accent); }
 .profile h1 a:hover { text-decoration: none; }
-.profile .email a, .profile .social a { color: var(--muted); }
-.profile .email a:hover, .profile .social a:hover { color: var(--link); }
+.profile .role { color: var(--muted); font-size: 1.05rem; margin: 4px 0 16px; }
+.profile .role a, .profile .email a, .profile .social a { color: var(--muted); }
+.profile .role a:hover, .profile .email a:hover, .profile .social a:hover { color: var(--link); }
 .profile .email { font-size: 0.95rem; }
 .profile .social { display: flex; justify-content: space-between; margin-top: 8px; font-size: 1.2rem; }
 
 /* other pages: small photo, no bio */
 .profile.compact { grid-template-columns: 112px minmax(0, 1fr); gap: 24px; align-items: center; }
 .profile.compact .avatar { width: 112px; height: 112px; margin: 0; }
-.profile.compact h1 { font-size: 2rem; margin-bottom: 0; }
+.profile.compact h1 { font-size: 2rem; }
+.profile.compact .role { margin: 2px 0 4px; }
 .profile.compact .social { justify-content: flex-start; gap: 16px; }
 
 #about p a { color: inherit; text-decoration: underline; text-decoration-color: color-mix(in srgb, var(--accent) 45%, transparent); text-decoration-thickness: 1px; text-underline-offset: 3px; }
@@ -239,7 +241,8 @@ h1, h2, h3 { font-weight: 700; line-height: 1.25; margin: 0; }
   .profile, .profile.compact { display: flex; flex-direction: column; align-items: center; gap: 0; text-align: center; }
   .profile-id, .profile-main { display: contents; }
   .profile .avatar, .profile.compact .avatar { width: 144px; height: 144px; margin-bottom: 12px; }
-  .profile h1 { order: 1; font-size: 2rem; margin-bottom: 0; }
+  .profile h1 { order: 1; font-size: 2rem; }
+  .profile .role { order: 2; margin: 4px 0; }
   .profile .email { order: 3; }
   .profile .social, .profile.compact .social { order: 4; justify-content: center; gap: 16px; }
   .profile #about { order: 5; margin-top: 24px; text-align: left; }
@@ -257,7 +260,8 @@ h1, h2, h3 { font-weight: 700; line-height: 1.25; margin: 0; }
 @media (pointer: coarse) {
   .profile .social, .profile.compact .social { gap: 0; flex-wrap: wrap; justify-content: center; margin-top: 0; }
   .profile .social a { display: flex; align-items: center; justify-content: center; width: 44px; height: 44px; }
-  .profile h1 a, .profile .email a { display: inline-flex; align-items: center; min-height: 44px; }
+  .profile h1 a, .profile .role a, .profile .email a { display: inline-flex; align-items: center; min-height: 44px; }
+  .profile .role { margin: 0; }
   /* the link covers its whole row or card */
   .mentee .entry-title a::after, .pub-title a::after { content: ""; position: absolute; inset: 0; }
 }
