@@ -28,6 +28,7 @@ bio: My research focuses on AI for reliable software engineering, including LLM 
 interests:
   - Trustworthy AI (MIAs on LLMs)
   - Retrieval-Augmented Generation (RAG)
+  - AI Agents
   - Agentic Search & Ranking
   - AI-Assisted Formal Verification
   - New Model Architectures
@@ -87,7 +88,7 @@ highlight_name: true
 ---
 
 
-I am a PhD candidate at [UC Irvine](https://uci.edu/), working with [Cristina Videira Lopes](https://mondego.ics.uci.edu/members/) at the [Mondego Research Group](https://mondego.ics.uci.edu/publications/). I am also fortunate to be mentored by and to collaborate with [Alberto Krone-Martins](https://scholar.google.com/citations?user=PbdCJBAAAAAJ&hl=en). My work spans membership inference attacks (MIAs) on LLMs, retrieval-augmented generation (RAG), agentic search and ranking, AI-assisted formal verification, and new model architectures.
+I am a PhD candidate at [UC Irvine](https://uci.edu/), working with [Cristina Videira Lopes](https://mondego.ics.uci.edu/members/) at the [Mondego Research Group](https://mondego.ics.uci.edu/publications/). I am also fortunate to be mentored by and to collaborate with [Alberto Krone-Martins](https://scholar.google.com/citations?user=PbdCJBAAAAAJ&hl=en). My work spans membership inference attacks (MIAs) on LLMs, retrieval-augmented generation (RAG), AI agents, agentic search and ranking, AI-assisted formal verification, and new model architectures.
 {style="text-align: justify;"}
 
 I received a B.S. in Agronomy and Computer Science at [Iowa State University](https://www.iastate.edu/). I worked as an undergraduate research assistant at [Laboratory for Software Design](https://lab-design.github.io/) with [Hridesh Rajan](https://hridesh.github.io/) and [Robert Dyer](https://cse.unl.edu/~rdyer/) on an ultra-large data mining project.

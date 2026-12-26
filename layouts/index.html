@@ -50,6 +50,18 @@
       {{ end }}
     </section>
 
+    <section class="section" id="projects">
+      <h2>Projects</h2>
+      {{ range site.Data.projects }}
+        <div class="entry">
+          <div class="entry-row">
+            <span class="entry-title"><a href="{{ .url }}" target="_blank" rel="noopener">{{ .name }}</a></span>
+          </div>
+          <div class="entry-sub">{{ .summary }}</div>
+        </div>
+      {{ end }}
+    </section>
+
     <section class="section" id="publications">
       <h2>Publications</h2>
       {{ $pubs := where site.RegularPages "Section" "publication" }}
