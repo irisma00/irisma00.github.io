@@ -101,7 +101,7 @@ h1, h2, h3 { font-weight: 700; line-height: 1.25; margin: 0; }
 
 /* ---- interests: one card each ---- */
 .interests { list-style: none; padding-left: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
-.interests li { display: flex; align-items: center; margin: 0; padding: 12px 16px; border: 1px solid var(--border); border-radius: 8px; font-weight: 600; line-height: 1.3; text-wrap: balance; }
+.interests li { display: flex; align-items: center; justify-content: center; text-align: center; margin: 0; padding: 12px; border: 1px solid var(--border); border-radius: 8px; font-size: 1rem; font-weight: 600; line-height: 1.3; text-wrap: balance; }
 
 .honors { display: grid; gap: 24px; }
 .honor-org { margin-bottom: 8px; }
@@ -122,13 +122,13 @@ h1, h2, h3 { font-weight: 700; line-height: 1.25; margin: 0; }
 
 /* ---- projects: three cards, each with a small picture ---- */
 .projects { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
-.project { display: flex; flex-direction: column; gap: 12px; padding: 16px; border: 1px solid var(--border); border-radius: 8px; color: var(--text); transition: border-color 0.15s; }
+.project { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px; padding: 16px; border: 1px solid var(--border); border-radius: 8px; color: var(--text); transition: border-color 0.15s; }
 .project:hover { text-decoration: none; border-color: var(--accent); }
 .project img { flex: none; display: block; width: 128px; height: 64px; border: 1px solid var(--border); border-radius: 6px; }
 .project-text { display: block; min-width: 0; }
 .project-name { display: block; font-weight: 600; margin-bottom: 4px; }
 .project:hover .project-name { color: var(--link); }
-.project-summary { display: block; color: var(--muted); font-size: 0.95rem; line-height: 1.3; }
+.project-summary { display: block; color: var(--muted); font-size: 0.95rem; line-height: 1.3; text-wrap: balance; }
 
 /* ---- mentees ---- */
 .mentees {
@@ -248,8 +248,7 @@ h1, h2, h3 { font-weight: 700; line-height: 1.25; margin: 0; }
   .interests { grid-template-columns: minmax(0, 1fr); gap: 8px; }
   .honors { gap: 16px; }
   .projects { grid-template-columns: minmax(0, 1fr); gap: 8px; }
-  .project { flex-direction: row; align-items: flex-start; padding: 12px; }
-  .project img { width: 96px; height: 48px; margin-top: 4px; }
+  .project-summary { text-wrap: wrap; }
   .mentees { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .pub { align-items: flex-start; gap: 12px; }
   .pub-figure { width: 104px; height: 72px; padding: 4px; margin-top: 4px; }
