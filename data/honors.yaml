@@ -1,6 +1,7 @@
 # Honors, awards, and grants, grouped by institution.
-# icon: a file name in assets/media/honors/
+# logo: a file in assets/media/icons/brands/; icon: a file name in assets/media/honors/
 - org: University of California, Irvine
+  logo: uci-simple-seal.png
   items:
     - year: 2024
       title: "Beall Applied Innovation's Graduate Innovation Fellowship"
@@ -23,6 +24,7 @@
       icon: medal
       amount: "$2,500"
 - org: Iowa State University
+  logo: isu.svg
   items:
     - year: 2021
       title: "Robert and Cecile Mitchell Scholarship"

@@ -105,13 +105,14 @@ h1, h2, h3 { font-weight: 700; line-height: 1.25; margin: 0; }
 .interests li { display: flex; align-items: center; justify-content: center; text-align: center; margin: 0; padding: 12px; border: 1px solid var(--border); border-radius: 8px; font-size: 1rem; font-weight: 600; line-height: 1.3; text-wrap: balance; }
 
 .honors { display: grid; gap: 24px; }
-.honor-org { margin-bottom: 8px; }
+.honor-org { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; }
+.honor-org img { flex: none; width: 36px; height: 36px; object-fit: contain; }
 .honors ul { list-style: none; padding-left: 0; }
 .honors li { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; line-height: 1.25; }
 .honors li:last-child { margin-bottom: 0; }
 /* line icons, drawn in the text color */
-.honor-icon { flex: none; color: var(--text); }
-.honor-icon svg { display: block; width: 20px; height: 20px; stroke-width: 1.75; }
+.honor-icon { flex: none; width: 36px; color: var(--text); }
+.honor-icon svg { display: block; margin: 0 auto; width: 20px; height: 20px; stroke-width: 1.75; }
 .honor-year, .honor-amount {
   color: var(--muted);
   font-size: 1.05rem;

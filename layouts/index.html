@@ -42,7 +42,7 @@
       <div class="honors">
         {{ range site.Data.honors }}
           <div>
-            <div class="entry-title honor-org">{{ .org }}</div>
+            <div class="entry-title honor-org">{{ with .logo }}{{ with resources.Get (printf "media/icons/brands/%s" .) }}<img src="{{ .RelPermalink }}" alt="" width="36" height="36" loading="lazy">{{ end }}{{ end }}{{ .org }}</div>
             <ul>
               {{ range .items }}
                 <li>
