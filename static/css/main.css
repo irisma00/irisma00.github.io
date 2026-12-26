@@ -177,36 +177,16 @@ h1, h2, h3 { font-weight: 700; line-height: 1.25; margin: 0; }
 .entry-title { font-weight: 600; }
 .entry-sub { color: var(--muted); font-size: 0.92rem; }
 
-/* ---- projects ---- */
-.projects {
-  display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 16px;
-}
-.project {
-  display: flex;
-  flex-direction: column;
-  border: 1px solid var(--border);
-  border-radius: 8px;
-  overflow: hidden;
-  color: var(--text);
-  transition: border-color 0.15s, box-shadow 0.15s;
-}
-.project:hover {
-  text-decoration: none;
-  border-color: var(--accent);
-  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.1);
-}
-.project img {
-  display: block;
-  width: 100%;
-  height: auto;
-  border-bottom: 1px solid var(--border);
-}
-.project-text { display: block; padding: 12px; }
-.project-name { display: block; font-weight: 600; margin-bottom: 4px; }
+/* ---- projects: rows like the publications ---- */
+.project { display: flex; align-items: center; gap: 16px; margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--border-soft); color: var(--text); }
+.project:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
+.project:hover { text-decoration: none; }
+.project img { flex: none; display: block; width: 168px; height: 84px; border: 1px solid var(--border); border-radius: 8px; }
+.project:hover img { border-color: var(--accent); }
+.project-text { display: block; min-width: 0; }
+.project-name { display: block; font-weight: 700; font-size: 1.1rem; margin-bottom: 4px; }
 .project:hover .project-name { color: var(--link); }
-.project-summary { display: block; color: var(--muted); font-size: 0.92rem; line-height: 1.3; }
+.project-summary { display: block; color: var(--muted); font-size: 0.95rem; }
 
 /* ---- mentees ---- */
 .mentees {
@@ -323,7 +303,8 @@ h1, h2, h3 { font-weight: 700; line-height: 1.25; margin: 0; }
 @media (max-width: 40em) {
   .intro { grid-template-columns: minmax(0, 1fr); }
   .honors { gap: 16px; }
-  .projects { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .project { align-items: flex-start; gap: 12px; }
+  .project img { width: 104px; height: 52px; margin-top: 4px; }
   .mentees { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .pub { align-items: flex-start; gap: 12px; }
   .pub-figure { width: 104px; height: 72px; padding: 4px; margin-top: 4px; }
