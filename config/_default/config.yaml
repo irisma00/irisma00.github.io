@@ -35,9 +35,6 @@ enableEmoji: true
 enableRobotsTXT: true
 footnotereturnlinkcontents: <sup>^</sup>
 ignoreFiles: [\.ipynb$, .ipynb_checkpoints$, \.Rmd$, \.Rmarkdown$, _cache$]
-permalinks:
-  tags: '/tag/:slug/'
-  publication_types: '/publication-type/:slug/'
 disableAliases: true
 outputs:
   home: [HTML, RSS, JSON, WebAppManifest, headers, redirects]
@@ -48,8 +45,6 @@ imaging:
   anchor: smart
 timeout: 600000
 taxonomies:
-  tag: tags
-  publication_type: publication_types
   author: authors
 markup:
   _merge: deep
