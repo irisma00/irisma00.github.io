@@ -51,7 +51,8 @@
             <ul>
               {{ range .items }}
                 <li>
-                  {{ with .year }}<span class="honor-year">[{{ . }}]</span> {{ end }}{{ .title }}{{ with .amount }} <span class="honor-amount">({{ . }})</span>{{ end }}
+                  {{ with .icon }}{{ with resources.Get (printf "media/honors/%s.svg" .) }}<span class="honor-icon"><img src="{{ .RelPermalink }}" width="18" height="18" alt=""></span>{{ end }}{{ end }}
+                  <span>{{ with .year }}<span class="honor-year">[{{ . }}]</span> {{ end }}{{ .title }}{{ with .amount }} <span class="honor-amount">({{ . }})</span>{{ end }}</span>
                 </li>
               {{ end }}
             </ul>
