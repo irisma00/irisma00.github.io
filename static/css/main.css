@@ -67,10 +67,10 @@ h1, h2, h3 { font-weight: 700; line-height: 1.25; margin: 0; }
 .profile .avatar { display: block; width: 168px; height: 168px; border-radius: 50%; object-fit: cover; }
 .profile-id { text-align: center; }
 .profile-id .avatar { margin-bottom: 16px; }
-.profile h1 { font-size: 2.4rem; line-height: 1.15; }
+.profile h1 { font-size: 2.4rem; line-height: 1.15; margin-bottom: 12px; }
 .profile h1 a { color: var(--accent); }
 .profile h1 a:hover { text-decoration: none; }
-.profile .role { color: var(--muted); font-size: 1.05rem; margin: 4px 0 16px; }
+.profile .role { color: var(--muted); font-size: 0.95rem; margin-bottom: 4px; }
 .profile .role a, .profile .email a, .profile .social a { color: var(--muted); }
 .profile .role a:hover, .profile .email a:hover, .profile .social a:hover { color: var(--link); }
 .profile .email { font-size: 0.95rem; }
@@ -79,7 +79,7 @@ h1, h2, h3 { font-weight: 700; line-height: 1.25; margin: 0; }
 /* other pages: small photo, no bio */
 .profile.compact { grid-template-columns: 112px minmax(0, 1fr); gap: 24px; align-items: center; }
 .profile.compact .avatar { width: 112px; height: 112px; margin: 0; }
-.profile.compact h1 { font-size: 2rem; }
+.profile.compact h1 { font-size: 2rem; margin-bottom: 0; }
 .profile.compact .role { margin: 2px 0 4px; }
 .profile.compact .social { justify-content: flex-start; gap: 16px; }
 
@@ -120,16 +120,15 @@ h1, h2, h3 { font-weight: 700; line-height: 1.25; margin: 0; }
 .entry-title { font-weight: 600; }
 .entry-sub { color: var(--muted); font-size: 0.92rem; }
 
-/* ---- projects: rows like the publications ---- */
-.project { display: flex; align-items: center; gap: 16px; margin-bottom: 12px; padding-bottom: 12px; border-bottom: 1px solid var(--border-soft); color: var(--text); }
-.project:last-child { margin-bottom: 0; padding-bottom: 0; border-bottom: none; }
-.project:hover { text-decoration: none; }
-.project img { flex: none; display: block; width: 168px; height: 84px; border: 1px solid var(--border); border-radius: 8px; }
-.project:hover img { border-color: var(--accent); }
+/* ---- projects: three cards, each with a small picture ---- */
+.projects { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.project { display: flex; flex-direction: column; gap: 12px; padding: 16px; border: 1px solid var(--border); border-radius: 8px; color: var(--text); transition: border-color 0.15s; }
+.project:hover { text-decoration: none; border-color: var(--accent); }
+.project img { flex: none; display: block; width: 128px; height: 64px; border: 1px solid var(--border); border-radius: 6px; }
 .project-text { display: block; min-width: 0; }
-.project-name { display: block; font-weight: 700; font-size: 1.1rem; margin-bottom: 4px; }
+.project-name { display: block; font-weight: 600; margin-bottom: 4px; }
 .project:hover .project-name { color: var(--link); }
-.project-summary { display: block; color: var(--muted); font-size: 0.95rem; }
+.project-summary { display: block; color: var(--muted); font-size: 0.95rem; line-height: 1.3; }
 
 /* ---- mentees ---- */
 .mentees {
@@ -241,15 +240,16 @@ h1, h2, h3 { font-weight: 700; line-height: 1.25; margin: 0; }
   .profile, .profile.compact { display: flex; flex-direction: column; align-items: center; gap: 0; text-align: center; }
   .profile-id, .profile-main { display: contents; }
   .profile .avatar, .profile.compact .avatar { width: 144px; height: 144px; margin-bottom: 12px; }
-  .profile h1 { order: 1; font-size: 2rem; }
+  .profile h1 { order: 1; font-size: 2rem; margin-bottom: 0; }
   .profile .role { order: 2; margin: 4px 0; }
   .profile .email { order: 3; }
   .profile .social, .profile.compact .social { order: 4; justify-content: center; gap: 16px; }
   .profile #about { order: 5; margin-top: 24px; text-align: left; }
   .interests { grid-template-columns: minmax(0, 1fr); gap: 8px; }
   .honors { gap: 16px; }
-  .project { align-items: flex-start; gap: 12px; }
-  .project img { width: 104px; height: 52px; margin-top: 4px; }
+  .projects { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+  .project { flex-direction: row; align-items: flex-start; padding: 12px; }
+  .project img { width: 96px; height: 48px; margin-top: 4px; }
   .mentees { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .pub { align-items: flex-start; gap: 12px; }
   .pub-figure { width: 104px; height: 72px; padding: 4px; margin-top: 4px; }

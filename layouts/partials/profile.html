@@ -15,7 +15,6 @@
   </div>
   <div class="profile-main">
     <h1><a href="/">{{ $admin.Title }}</a></h1>
-    <div class="role">{{ $admin.Params.role }}{{ range $admin.Params.organizations }}, <a href="{{ .url }}">{{ .name }}</a>{{ end }}</div>
     {{ if .IsHome }}
       <section id="about">{{ $admin.Content }}</section>
     {{ else }}
@@ -25,6 +24,7 @@
 </header>
 
 {{ define "contact" }}
+  <div class="role">{{ .admin.Params.role }}{{ range .admin.Params.organizations }}, <a href="{{ .url }}">{{ .name }}</a>{{ end }}</div>
   {{ with .email }}<div class="email"><a href="mailto:{{ . }}">{{ . }}</a></div>{{ end }}
   <div class="social">
     {{ range .admin.Params.social }}
