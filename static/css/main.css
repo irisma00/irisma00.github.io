@@ -183,8 +183,9 @@ h1, h2, h3 { font-weight: 700; line-height: 1.25; margin: 0; }
 
 /* ---- education ---- */
 .schools { list-style: none; padding-left: 0; }
-.schools li { display: flex; align-items: center; gap: 12px; margin-bottom: 0.45em; line-height: 1.25; }
-.schools img { flex: none; width: 40px; height: 40px; object-fit: contain; }
+.schools li { display: flex; align-items: center; gap: 14px; margin-bottom: 0.7em; line-height: 1.25; }
+.schools img { flex: none; width: 72px; height: 72px; object-fit: contain; }
+.degree + .degree { margin-top: 0.4em; }
 
 /* ---- projects ---- */
 .projects {

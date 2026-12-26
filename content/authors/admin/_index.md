@@ -36,15 +36,15 @@ education:
   courses:
     - course: Ph.D. in Software Engineering
       institution: University of California, Irvine
-      icon: org-uci
+      icon: uci-simple-seal.png
       year: current
     - course: M.S. in Software Engineering
       institution: University of California, Irvine
-      icon: org-uci
+      icon: uci-simple-seal.png
       year: 2026
     - course: B.S. in Agronomy, Computer Science
       institution: Iowa State University
-      icon: isu
+      icon: isu.svg
       year: 2022
 
 # Social/Academic Networking
