@@ -5,8 +5,8 @@
 - name: Agent Assisted Interview Prep
   url: https://github.com/irisma00/ai-interview-prep
   image: media/projects/ai-interview-prep.png
-  summary: AI and ML questions with tested code
-- name: Green Card Application Agent
+  summary: Practice AI and ML questions with an agent
+- name: Green Card Prep Agent
   url: https://github.com/irisma00/niw-prep-agent
   image: media/projects/niw-prep-agent.png
   summary: Helps check your EB-2 NIW documents
