@@ -153,9 +153,6 @@ h1, h2, h3 { font-weight: 700; line-height: 1.25; margin: 0; }
 /* running text: about 72 characters a line */
 #about p { max-width: 39rem; }
 
-.interests { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 24px; }
-.interests li { margin-bottom: 0; }
-
 .honors { display: grid; gap: 24px; }
 .honor-org { margin-bottom: 8px; }
 .honors ul { list-style: none; padding-left: 0; }
@@ -317,7 +314,6 @@ h1, h2, h3 { font-weight: 700; line-height: 1.25; margin: 0; }
 
 /* one column */
 @media (max-width: 40em) {
-  .interests { grid-template-columns: minmax(0, 1fr); }
   .honors { gap: 16px; }
   .projects { grid-template-columns: minmax(0, 1fr); gap: 12px; }
   .mentees { grid-template-columns: repeat(2, minmax(0, 1fr)); }
