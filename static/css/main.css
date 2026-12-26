@@ -161,21 +161,9 @@ h1, h2, h3 { font-weight: 700; line-height: 1.25; margin: 0; }
 .honors ul { list-style: none; padding-left: 0; }
 .honors li { display: flex; align-items: center; gap: 12px; margin-bottom: 8px; line-height: 1.25; }
 .honors li:last-child { margin-bottom: 0; }
-.honor-icon {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  flex: none;
-  width: 32px;
-  height: 32px;
-  border-radius: 50%;
-  background: #e4e7fb;
-}
-.honors li:nth-child(5n+2) .honor-icon { background: #fdeadb; }
-.honors li:nth-child(5n+3) .honor-icon { background: #ddf1ea; }
-.honors li:nth-child(5n+4) .honor-icon { background: #fbe3ea; }
-.honors li:nth-child(5n+5) .honor-icon { background: #fbf1cf; }
-.honor-icon img { display: block; width: 18px; height: 18px; }
+/* line icons, drawn in the text color */
+.honor-icon { flex: none; color: var(--text); }
+.honor-icon svg { display: block; width: 22px; height: 22px; stroke-width: 1.75; }
 .honor-year, .honor-amount {
   color: var(--muted);
   font-size: 1.2rem;
