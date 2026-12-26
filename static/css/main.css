@@ -120,15 +120,15 @@ h1, h2, h3 { font-weight: 700; line-height: 1.25; margin: 0; }
 .entry-title { font-weight: 600; }
 .entry-sub { color: var(--muted); font-size: 0.92rem; }
 
-/* ---- projects: three cards, each with a small picture ---- */
+/* ---- projects: three cards, small picture left, text right ---- */
 .projects { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
-.project { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 12px; padding: 16px; border: 1px solid var(--border); border-radius: 8px; color: var(--text); transition: border-color 0.15s; }
+.project { display: flex; align-items: center; gap: 12px; padding: 8px 12px; border: 1px solid var(--border); border-radius: 8px; color: var(--text); transition: border-color 0.15s; }
 .project:hover { text-decoration: none; border-color: var(--accent); }
-.project img { flex: none; display: block; width: 128px; height: 64px; border: 1px solid var(--border); border-radius: 6px; }
-.project-text { display: block; min-width: 0; }
-.project-name { display: block; font-weight: 600; margin-bottom: 4px; }
+.project img { flex: none; display: block; width: 80px; height: 40px; border: 1px solid var(--border); border-radius: 4px; }
+.project-text { display: block; min-width: 0; align-self: flex-start; }
+.project-name { display: block; font-size: 1rem; font-weight: 600; line-height: 1.3; margin-bottom: 2px; }
 .project:hover .project-name { color: var(--link); }
-.project-summary { display: block; color: var(--muted); font-size: 0.95rem; line-height: 1.3; text-wrap: balance; }
+.project-summary { display: block; color: var(--muted); font-size: 0.9rem; line-height: 1.25; }
 
 /* ---- mentees ---- */
 .mentees {
@@ -248,7 +248,7 @@ h1, h2, h3 { font-weight: 700; line-height: 1.25; margin: 0; }
   .interests { grid-template-columns: minmax(0, 1fr); gap: 8px; }
   .honors { gap: 16px; }
   .projects { grid-template-columns: minmax(0, 1fr); gap: 8px; }
-  .project-summary { text-wrap: wrap; }
+  .project img { width: 104px; height: 52px; }
   .mentees { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .pub { align-items: flex-start; gap: 12px; }
   .pub-figure { width: 104px; height: 72px; padding: 4px; margin-top: 4px; }
