@@ -183,8 +183,8 @@ h1, h2, h3 { font-weight: 700; line-height: 1.25; margin: 0; }
 
 /* ---- education ---- */
 .schools { list-style: none; padding-left: 0; }
-.schools li { display: flex; align-items: center; gap: 14px; margin-bottom: 10px; line-height: 1.25; }
-.schools img { flex: none; width: 72px; height: 72px; object-fit: contain; }
+.schools li { display: flex; align-items: center; gap: 12px; margin-bottom: 10px; line-height: 1.25; }
+.schools img { flex: none; width: 44px; height: 44px; object-fit: contain; }
 
 /* ---- projects ---- */
 .projects {

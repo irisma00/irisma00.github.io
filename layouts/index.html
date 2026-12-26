@@ -19,7 +19,7 @@
           <ul class="schools">
             {{ range $admin.Params.education.courses }}
               <li>
-                {{ with .icon }}{{ with resources.Get (printf "media/icons/brands/%s" .) }}<img src="{{ .RelPermalink }}" width="72" height="72" alt="">{{ end }}{{ end }}
+                {{ with .icon }}{{ with resources.Get (printf "media/icons/brands/%s" .) }}<img src="{{ .RelPermalink }}" width="44" height="44" alt="">{{ end }}{{ end }}
                 <div><strong>{{ .course }}</strong><br><span class="entry-sub">{{ .institution }}{{ with .year }} · {{ . }}{{ end }}</span></div>
               </li>
             {{ end }}
