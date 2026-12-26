@@ -181,6 +181,11 @@ h1, h2, h3 { font-weight: 700; line-height: 1.25; margin: 0; }
 .entry-meta { color: var(--muted); font-size: 0.86rem; white-space: nowrap; }
 .entry-sub { color: var(--muted); font-size: 0.92rem; }
 
+/* ---- education ---- */
+.schools { list-style: none; padding-left: 0; }
+.schools li { display: flex; align-items: center; gap: 12px; margin-bottom: 0.45em; line-height: 1.25; }
+.schools img { flex: none; width: 40px; height: 40px; object-fit: contain; }
+
 /* ---- projects ---- */
 .projects {
   display: grid;

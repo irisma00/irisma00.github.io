@@ -22,28 +22,29 @@ organizations:
     url: https://uci.edu/
 
 # Short bio (displayed in user profile at end of posts)
-bio: My research focuses on AI for reliable software engineering, including LLM memorization, hallucination detection, retrieval-augmented generation, and verified program synthesis.
+bio: My research focuses on AI agents for research, agentic search, verified coding agents, and LLM memorization.
 
 # Interests to show in About widget
 interests:
-  - Trustworthy AI (MIAs on LLMs)
-  - Retrieval-Augmented Generation (RAG)
-  - AI Agents
-  - Agentic Search & Ranking
-  - AI-Assisted Formal Verification
-  - New Model Architectures
+  - Research Agents
+  - Agentic Search
+  - Verified Coding Agents
+  - LLM Memorization
 
 # Education to show in About widget
 education:
   courses:
     - course: Ph.D. in Software Engineering
       institution: University of California, Irvine
+      icon: org-uci
       year: current
     - course: M.S. in Software Engineering
       institution: University of California, Irvine
+      icon: org-uci
       year: 2026
     - course: B.S. in Agronomy, Computer Science
       institution: Iowa State University
+      icon: isu
       year: 2022
 
 # Social/Academic Networking
@@ -88,7 +89,7 @@ highlight_name: true
 ---
 
 
-I am a PhD candidate at [UC Irvine](https://uci.edu/), working with [Cristina Videira Lopes](https://mondego.ics.uci.edu/members/) at the [Mondego Research Group](https://mondego.ics.uci.edu/publications/). I am also fortunate to be mentored by and to collaborate with [Alberto Krone-Martins](https://scholar.google.com/citations?user=PbdCJBAAAAAJ&hl=en). My work spans membership inference attacks (MIAs) on LLMs, retrieval-augmented generation (RAG), AI agents, agentic search and ranking, AI-assisted formal verification, and new model architectures.
+I am a PhD candidate at [UC Irvine](https://uci.edu/), working with [Cristina Videira Lopes](https://mondego.ics.uci.edu/members/) at the [Mondego Research Group](https://mondego.ics.uci.edu/publications/). I am also fortunate to be mentored by and to collaborate with [Alberto Krone-Martins](https://scholar.google.com/citations?user=PbdCJBAAAAAJ&hl=en). My work spans AI agents for research, agentic search, coding agents that write verified code, and memorization in LLMs.
 {style="text-align: justify;"}
 
 I received a B.S. in Agronomy and Computer Science at [Iowa State University](https://www.iastate.edu/). I worked as an undergraduate research assistant at [Laboratory for Software Design](https://lab-design.github.io/) with [Hridesh Rajan](https://hridesh.github.io/) and [Robert Dyer](https://cse.unl.edu/~rdyer/) on an ultra-large data mining project.
