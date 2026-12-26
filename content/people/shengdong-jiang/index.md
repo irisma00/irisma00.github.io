@@ -1,6 +1,7 @@
 ---
 title: Shengdong Jiang
 summary: Undergraduate Student, University of Waterloo (Summer 2026)
+avatar: fox
 tags:
   - Mentoring
 

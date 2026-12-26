@@ -1,6 +1,7 @@
 ---
 title: Avery Zhuang
 summary: Undergraduate Student, UCI (Summer 2024)
+avatar: koala
 tags:
   - Mentoring
 

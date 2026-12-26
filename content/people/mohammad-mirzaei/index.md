@@ -1,6 +1,7 @@
 ---
 title: Mohammad Mirzaei
 summary: Undergraduate Student, UCI (Summer 2024)
+avatar: frog
 tags:
   - Mentoring
 

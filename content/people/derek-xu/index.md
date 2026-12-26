@@ -1,6 +1,7 @@
 ---
 title: Derek Xu
 summary: Undergraduate Student, UCI (Winter 2024 -- Spring 2025)
+avatar: penguin
 tags:
   - Mentoring
 

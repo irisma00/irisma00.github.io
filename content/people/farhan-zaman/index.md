@@ -1,6 +1,7 @@
 ---
 title: Farhan Zaman
 summary: Undergraduate Student, UCI (Summer 2024)
+avatar: cat
 tags:
   - Mentoring
 

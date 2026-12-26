@@ -1,6 +1,7 @@
 ---
 title: Ryan Zhuang
 summary: Undergraduate Student, UCI (Summer 2024)
+avatar: rabbit
 tags:
   - Mentoring
 

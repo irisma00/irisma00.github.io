@@ -1,6 +1,7 @@
 ---
 title: Jianfeng Ma
 summary: Undergraduate Student, UCI (Winter 2024 -- Spring 2025)
+avatar: tiger
 tags:
   - Mentoring
 
