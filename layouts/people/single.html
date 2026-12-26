@@ -6,10 +6,10 @@
       <h2 style="border:none; padding-bottom:0; text-transform:none; letter-spacing:normal; font-size:1.4rem;">{{ .Title }}</h2>
       <p class="entry-sub">{{ .Params.summary }}</p>
       {{ with .Params.links }}{{ with (index . 0).url }}
-        <p><a href="{{ . }}" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> Connect</a></p>
+        <p><a class="solo-link" href="{{ . }}" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i> Connect</a></p>
       {{ end }}{{ end }}
       {{ .Content }}
-      <p style="margin-top:24px;"><a href="/people/">&larr; All mentees</a></p>
+      <p style="margin-top:24px;"><a class="solo-link" href="/people/">&larr; All mentees</a></p>
     </section>
   </div>
 </div>
