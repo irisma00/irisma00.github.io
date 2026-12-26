@@ -124,7 +124,7 @@ h1, h2, h3 { font-weight: 700; line-height: 1.25; margin: 0; }
 .projects { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
 .project { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 8px; padding: 12px; border: 1px solid var(--border); border-radius: 8px; color: var(--text); transition: border-color 0.15s; }
 .project:hover { text-decoration: none; border-color: var(--accent); }
-.project img { flex: none; display: block; width: 112px; height: 56px; border: 1px solid var(--border); border-radius: 4px; }
+.project img { flex: none; display: block; width: 144px; height: 72px; border: 1px solid var(--border); border-radius: 4px; }
 .project-text { display: block; min-width: 0; }
 .project-name { display: block; font-size: 1rem; font-weight: 600; line-height: 1.3; margin-bottom: 2px; }
 .project:hover .project-name { color: var(--link); }
