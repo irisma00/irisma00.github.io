@@ -16,20 +16,13 @@
       <div class="section-cols">
         <div>
           <h2>Education</h2>
-          {{/* Degrees in a row from the same school share one logo. */}}
-          {{ $school := "" }}
           <ul class="schools">
-            {{ range $i, $c := $admin.Params.education.courses }}
-              {{ if ne $c.institution $school }}
-                {{ if $i }}</div></li>{{ end }}
-                <li>
-                  {{ with $c.icon }}{{ with resources.Get (printf "media/icons/brands/%s" .) }}<img src="{{ .RelPermalink }}" width="72" height="72" alt="">{{ end }}{{ end }}
-                  <div>
-                {{ $school = $c.institution }}
-              {{ end }}
-              <div class="degree"><strong>{{ $c.course }}</strong><br><span class="entry-sub">{{ $c.institution }}{{ with $c.year }} · {{ . }}{{ end }}</span></div>
+            {{ range $admin.Params.education.courses }}
+              <li>
+                {{ with .icon }}{{ with resources.Get (printf "media/icons/brands/%s" .) }}<img src="{{ .RelPermalink }}" width="72" height="72" alt="">{{ end }}{{ end }}
+                <div><strong>{{ .course }}</strong><br><span class="entry-sub">{{ .institution }}{{ with .year }} · {{ . }}{{ end }}</span></div>
+              </li>
             {{ end }}
-            {{ if $school }}</div></li>{{ end }}
           </ul>
         </div>
         <div>
