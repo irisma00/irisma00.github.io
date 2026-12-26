@@ -11,6 +11,8 @@ authors:
   - Yostina S. Armanyous
   - Danielle Linden
   - admin
+# The paper has 12 authors (all in cite.bib). This prints "et al." after the names above.
+authors_et_al: true
 
 date: '2025-05-01'
 doi: '10.1007/978-3-031-88346-0_3'

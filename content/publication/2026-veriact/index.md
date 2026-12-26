@@ -6,8 +6,10 @@ title: 'Spec-Harness: Assessing and Guiding LLM-Synthesized Formal Specification
 # and it will be replaced with their full name and linked to their profile.
 authors:
   - Md Rakib Hossain Misu
-  - admin
   - Cristina Videira Lopes
+  - admin
+  - Yuangang Li
+  - Shuvendu Lahiri
 
 date: '2026-03-31'
 doi: ''
