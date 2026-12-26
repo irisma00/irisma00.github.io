@@ -75,3 +75,5 @@ highlight_name: true
 I am a PhD candidate at [UC Irvine](https://uci.edu/), working with [Cristina Videira Lopes](https://mondego.ics.uci.edu/members/) at the [Mondego Research Group](https://mondego.ics.uci.edu/publications/). I am also fortunate to be mentored by and to collaborate with [Alberto Krone-Martins](https://scholar.google.com/citations?user=PbdCJBAAAAAJ&hl=en). My work spans agent search, engineering, architecture and evaluation, memorization in agents and LLMs, and LLM assisted formal verification.
 
 I received a B.S. in Agronomy and Computer Science at [Iowa State University](https://www.iastate.edu/). I worked as an undergraduate research assistant at [Laboratory for Software Design](https://lab-design.github.io/) with [Hridesh Rajan](https://hridesh.github.io/) and [Robert Dyer](https://cse.unl.edu/~rdyer/) on an ultra-large data mining project.
+
+I love building things and helping others. In my free time, I make open source AI tools, such as [an interview prep project](https://github.com/irisma00/ai-interview-prep) for students and [a green card prep agent](https://github.com/irisma00/niw-prep-agent) for researchers and engineers.
