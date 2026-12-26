@@ -1,12 +1,12 @@
 - name: RAGMan
   url: https://github.com/irisma00/ragman-backend
   image: media/projects/ragman.png
-  summary: Open source framework for AI tutors and assistants that answer from your own documents.
+  summary: AI tutors that answer from your documents
 - name: AI Interview Prep
   url: https://github.com/irisma00/ai-interview-prep
   image: media/projects/ai-interview-prep.png
-  summary: Interview questions and answers on LLMs, AI agents, machine learning and coding, with tested Python code.
+  summary: LLM, agent and ML questions with tested code
 - name: NIW Prep Agent
   url: https://github.com/irisma00/niw-prep-agent
   image: media/projects/niw-prep-agent.png
-  summary: Agent instructions that help EB-2 NIW applicants collect and cross-check their documents. Not legal advice.
+  summary: Agent that helps check your EB-2 NIW documents
