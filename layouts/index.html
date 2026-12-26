@@ -15,17 +15,17 @@
     <section class="section" id="interests">
       <div class="section-cols">
         <div>
-          <h2>Research Interests</h2>
-          <ul>
-            {{ range $admin.Params.interests }}<li>{{ . }}</li>{{ end }}
-          </ul>
-        </div>
-        <div>
           <h2>Education</h2>
           <ul>
             {{ range $admin.Params.education.courses }}
               <li><strong>{{ .course }}</strong><br><span class="entry-sub">{{ .institution }}{{ with .year }} · {{ . }}{{ end }}</span></li>
             {{ end }}
+          </ul>
+        </div>
+        <div>
+          <h2>Research Interests</h2>
+          <ul>
+            {{ range $admin.Params.interests }}<li>{{ . }}</li>{{ end }}
           </ul>
         </div>
       </div>
@@ -52,14 +52,20 @@
 
     <section class="section" id="projects">
       <h2>Projects</h2>
-      {{ range site.Data.projects }}
-        <div class="entry">
-          <div class="entry-row">
-            <span class="entry-title"><a href="{{ .url }}" target="_blank" rel="noopener">{{ .name }}</a></span>
-          </div>
-          <div class="entry-sub">{{ .summary }}</div>
-        </div>
-      {{ end }}
+      <div class="projects">
+        {{ range site.Data.projects }}
+          <a class="project" href="{{ .url }}" target="_blank" rel="noopener">
+            {{ with resources.Get .image }}
+              {{ $img := .Fill "640x320 webp Top" }}
+              <img src="{{ $img.RelPermalink }}" width="640" height="320" alt="" loading="lazy">
+            {{ end }}
+            <span class="project-text">
+              <span class="project-name">{{ .name }}</span>
+              <span class="project-summary">{{ .summary }}</span>
+            </span>
+          </a>
+        {{ end }}
+      </div>
     </section>
 
     <section class="section" id="publications">
