@@ -31,22 +31,6 @@ interests:
   - Verified Coding Agents
   - LLM Memorization
 
-# Education to show in About widget
-education:
-  courses:
-    - course: Ph.D. in Software Engineering
-      institution: University of California, Irvine
-      icon: uci-simple-seal.png
-      year: current
-    - course: M.S. in Software Engineering
-      institution: University of California, Irvine
-      icon: uci-simple-seal.png
-      year: 2026
-    - course: B.S. in Agronomy, Computer Science
-      institution: Iowa State University
-      icon: isu.svg
-      year: 2022
-
 # Social/Academic Networking
 # For available icons, see: https://wowchemy.com/docs/getting-started/page-builder/#icons
 #   For an email link, use "fas" icon pack, "envelope" icon, and a link in the

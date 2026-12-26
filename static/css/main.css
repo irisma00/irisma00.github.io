@@ -153,42 +153,19 @@ h1, h2, h3 { font-weight: 700; line-height: 1.25; margin: 0; }
 /* running text: about 72 characters a line */
 #about p { max-width: 39rem; }
 
-.section-cols {
-  display: grid;
-  grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
-  gap: 24px;
-}
-.section-cols.single-col {
-  grid-template-columns: 1fr;
-}
+.interests { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px 24px; }
+.interests li { margin-bottom: 0; }
+
+.honors { display: grid; gap: 24px; }
 .honor-org { margin-bottom: 6px; }
 .honor-year, .honor-amount {
   color: var(--muted);
   font-size: 1.2rem;
 }
 
-/* ---- entry (experience / honors / mentoring rows) ---- */
-.entry { position: relative; margin-bottom: 12px; }
-.entry:last-child { margin-bottom: 0; }
-
-.entry-row {
-  display: flex;
-  justify-content: space-between;
-  align-items: baseline;
-  gap: 12px;
-  flex-wrap: wrap;
-}
-
+/* ---- names and small lines (honors, mentoring) ---- */
 .entry-title { font-weight: 600; }
-.entry-org { font-size: 0.92rem; }
-.entry-org a { color: var(--muted); }
-.entry-meta { color: var(--muted); font-size: 0.86rem; white-space: nowrap; }
 .entry-sub { color: var(--muted); font-size: 0.92rem; }
-
-/* ---- education ---- */
-.schools { list-style: none; padding-left: 0; }
-.schools li { display: flex; align-items: center; gap: 12px; margin-bottom: 12px; line-height: 1.25; }
-.schools img { flex: none; width: 44px; height: 44px; object-fit: contain; }
 
 /* ---- projects ---- */
 .projects {
@@ -334,15 +311,13 @@ h1, h2, h3 { font-weight: 700; line-height: 1.25; margin: 0; }
 
 /* one column */
 @media (max-width: 40em) {
-  .section-cols { grid-template-columns: minmax(0, 1fr); gap: 32px; }
-  .section-cols.single-col { gap: 16px; }
+  .interests { grid-template-columns: minmax(0, 1fr); }
+  .honors { gap: 16px; }
   .projects { grid-template-columns: minmax(0, 1fr); gap: 12px; }
   .mentees { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .pub { align-items: flex-start; gap: 12px; }
   .pub-figure { width: 104px; height: 72px; padding: 4px; margin-top: 4px; }
   .pub-title { font-size: 1.08rem; line-height: 1.25; }
-  .entry { margin-bottom: 16px; }
-  .entry-row { flex-direction: column; align-items: flex-start; gap: 2px; }
 }
 
 /* touch screens: tap areas of at least 44 x 44 px */
@@ -352,5 +327,5 @@ h1, h2, h3 { font-weight: 700; line-height: 1.25; margin: 0; }
   .sidebar h1 a, .sidebar .org a, .sidebar .email a { display: inline-flex; align-items: center; min-height: 44px; }
   .sidebar .role, .sidebar .email, .sidebar h1 { margin: 0; }
   /* the link covers its whole row or card */
-  .entry-org a::after, .mentee .entry-title a::after, .pub-title a::after { content: ""; position: absolute; inset: 0; }
+  .mentee .entry-title a::after, .pub-title a::after { content: ""; position: absolute; inset: 0; }
 }
