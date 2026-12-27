@@ -6,7 +6,7 @@ title: 'Integrating AI Tutors in a Programming Course'
 # and it will be replaced with their full name and linked to their profile.
 authors:
   - admin
-  - Alberto Krone Martins
+  - Alberto Krone-Martins
   - Cristina Videira Lopes
 
 # Author notes (optional)
